@@ -1,0 +1,39 @@
+# Keeps the "Latest videos" strip in README.md up to date.
+# Runs once a day and whenever you press "Run workflow" on the Actions tab.
+# GitHub pauses scheduled jobs after 60 days without activity in the repository;
+# it emails you first, and "Enable workflow" on the Actions tab turns it back on.
+name: Latest videos
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: latest-videos
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Test the script
+        run: node --test scripts/update-videos.test.mjs
+      - name: Read the YouTube feed and rewrite the strip
+        run: node scripts/update-videos.mjs
+      - name: Commit if the strip changed
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "No change."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update latest videos" README.md
+          git pull --rebase
+          git push

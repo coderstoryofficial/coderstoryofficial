@@ -1,0 +1,9 @@
+tools/fonts/
+tools/.venv/
+tools/private-words.txt
+preview/
+extras/
+__pycache__/
+.DS_Store
+node_modules/
+.claude/
