@@ -70,16 +70,16 @@ Early chapters, still public: [callbacks](https://github.com/coderstoryofficial/
 
 <!-- VIDEOS:START -->
 <p align="center">
+<a href="https://www.youtube.com/shorts/9ZCwxPgPeTI" title="My SaaS Revenue: Every Product and What It Earned"><img src="https://i.ytimg.com/vi/9ZCwxPgPeTI/oar2.jpg" alt="My SaaS Revenue: Every Product and What It Earned" width="23.5%"></a>
 <a href="https://www.youtube.com/shorts/8Rxk5KiqSks" title="I built a SaaS in 7 days. It has made -$0.50."><img src="https://i.ytimg.com/vi/8Rxk5KiqSks/oar2.jpg" alt="I built a SaaS in 7 days. It has made -$0.50." width="23.5%"></a>
 <a href="https://www.youtube.com/shorts/tPceIHrSdtI" title="Part 2 of AI That Ships"><img src="https://i.ytimg.com/vi/tPceIHrSdtI/oar2.jpg" alt="Part 2 of AI That Ships" width="23.5%"></a>
 <a href="https://www.youtube.com/shorts/ztz15Xw1gdI" title="I tried to build a full marketplace after learning PHP basics 💀"><img src="https://i.ytimg.com/vi/ztz15Xw1gdI/oar2.jpg" alt="I tried to build a full marketplace after learning PHP basics 💀" width="23.5%"></a>
-<a href="https://www.youtube.com/shorts/GeGVDLjFeic" title="Your Long AI Chat Is Making It Dumber"><img src="https://i.ytimg.com/vi/GeGVDLjFeic/oar2.jpg" alt="Your Long AI Chat Is Making It Dumber" width="23.5%"></a>
 </p>
 <p>
-<sub>01 &nbsp;<a href="https://www.youtube.com/shorts/8Rxk5KiqSks">I built a SaaS in 7 days. It has made -$0.50.</a></sub><br>
-<sub>02 &nbsp;<a href="https://www.youtube.com/shorts/tPceIHrSdtI">Part 2 of AI That Ships</a></sub><br>
-<sub>03 &nbsp;<a href="https://www.youtube.com/shorts/ztz15Xw1gdI">I tried to build a full marketplace after learning PHP basics 💀</a></sub><br>
-<sub>04 &nbsp;<a href="https://www.youtube.com/shorts/GeGVDLjFeic">Your Long AI Chat Is Making It Dumber</a></sub>
+<sub>01 &nbsp;<a href="https://www.youtube.com/shorts/9ZCwxPgPeTI">My SaaS Revenue: Every Product and What It Earned</a></sub><br>
+<sub>02 &nbsp;<a href="https://www.youtube.com/shorts/8Rxk5KiqSks">I built a SaaS in 7 days. It has made -$0.50.</a></sub><br>
+<sub>03 &nbsp;<a href="https://www.youtube.com/shorts/tPceIHrSdtI">Part 2 of AI That Ships</a></sub><br>
+<sub>04 &nbsp;<a href="https://www.youtube.com/shorts/ztz15Xw1gdI">I tried to build a full marketplace after learning PHP basics 💀</a></sub>
 </p>
 <!-- VIDEOS:END -->
 
